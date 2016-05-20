@@ -1,6 +1,7 @@
 ## What is the Tasky ?
 
-[[https://github.com/jsilvestre/tasky/blob/master/dist/client/public/icons/main_icon.svg]]
+![Tasky board](https://dev.cozy.io/images/home-screenshot.jpg)
+
 Tasky is a todo list. It permits to : 
 * create tasks;
 * tag tasks in order to organize them;
