@@ -1,6 +1,6 @@
 ## What is the Tasky ?
 
-![Tasky icon](https://github.com/jsilvestre/tasky/blob/master/dist/client/public/icons/main_icon.svg)Tasky is a todo list. It permits to : 
+![Tasky icon](https://github.com/jsilvestre/tasky/blob/master/dist/client/public/icons/main_icon.svg)!Tasky is a todo list. It permits to : 
 * create tasks;
 * tag tasks in order to organize them;
 * close tasks;
