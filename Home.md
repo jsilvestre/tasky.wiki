@@ -26,6 +26,16 @@ Create a task on the right in the "What should you do ?" text line : enter the t
 
 ### How to tag a task
 
-Before the text of the task enter the tag with the # character and the task is now present in the corresponding tag which is added in the right panel.
+Before the text of the task, or after it, enter the tag with the '#' character and the task is now present in the corresponding tag which is added in the left panel.
 
 `#mytag My first task`
+
+or
+
+`My first task #mytag`
+
+A task may have more than one tag. In this case, it will appear in all the list corresponding to these tags.
+
+`#mytag1 #mytag2 My second task` will appear in #mytag1, #mytag2, #mytag1 AND #mytag2, #mytag2 and #mytag1
+
+In the tags list, it is possible to select tasks for one tag or tasks with a combination of tags (corresponding to AND (mytag1 AND mytag2). It is currently not possible to view list of task from this tag OR this tag, except for the "To do" tag which permit to view all tasks.
