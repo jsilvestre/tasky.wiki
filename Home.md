@@ -26,6 +26,8 @@ Create a task on the right in the "What should you do ?" text line : enter the t
 
 ### How to tag a task
 
+![Tags](https://forum.cozy.io/uploads/default/original/1X/963ae969f523e4ae3a70fae138d08c15dc454b8a.png)
+
 Before the text of the task, or after it, enter the tag with the '#' character and the task is now present in the corresponding tag which is added in the left panel.
 
 `#mytag My first task`
