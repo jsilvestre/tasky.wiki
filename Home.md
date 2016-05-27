@@ -10,11 +10,15 @@ Tasky is a todo list. It permits to :
 
 ## How to install it ?
 
-From your Cozy, go to the "Add application" and click on "Tasky".
+From your Cozy, go to the "Store" and click on "Tasky".
+
+![Tasky icon](https://github.com/logirard/tasky/blob/master/doc/Tasky.png)
 
 ## How to use it ?
 
 From your Cozy, go to "Productivity" area and click on "Tasky" green button.
+
+![Productivity area](https://github.com/logirard/tasky/blob/master/doc/Productivity.png)
 
 Once opened, you have two main areas :
 * on the left, the archive items and below the "tags" ("to do" by default);
